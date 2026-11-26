@@ -1,0 +1,18 @@
+{
+  "extraKnownMarketplaces": {
+    "tsa-web-toolkit": { "source": { "source": "github", "repo": "ImTetro/tsa-website", "ref": "claude-toolkit" } },
+    "knowledge-work-plugins": { "source": { "source": "github", "repo": "anthropics/knowledge-work-plugins" } },
+    "gsap-skills": { "source": { "source": "github", "repo": "greensock/gsap-skills" } }
+  },
+  "enabledPlugins": {
+    "tsa-site@tsa-web-toolkit": true,
+    "web-craft@tsa-web-toolkit": true,
+    "frontend-design@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "chrome-devtools-mcp@claude-plugins-official": true,
+    "figma@claude-plugins-official": true,
+    "design@knowledge-work-plugins": true,
+    "searchfit-seo@knowledge-work-plugins": true,
+    "gsap-skills@gsap-skills": true
+  }
+}

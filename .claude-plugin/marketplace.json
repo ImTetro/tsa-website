@@ -1,0 +1,9 @@
+{
+  "name": "tsa-web-toolkit",
+  "owner": { "name": "Ofek Tetro" },
+  "metadata": { "description": "Website design and animation toolkit for the TSA architecture site" },
+  "plugins": [
+    { "name": "tsa-site", "source": "./plugins/tsa-site", "description": "Project context for the Tetro Shachar Architects website (Hebrew RTL, Astro, GSAP, Lenis)" },
+    { "name": "web-craft", "source": "./plugins/web-craft", "description": "Animation and UI-polish skills (Emil Kowalski, MIT) plus Vercel's web-design-guidelines (MIT)" }
+  ]
+}

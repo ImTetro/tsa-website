@@ -1,0 +1,10 @@
+# plugin@marketplace, one per line. Lines starting with # are skipped.
+tsa-site@tsa-web-toolkit
+web-craft@tsa-web-toolkit
+frontend-design@claude-plugins-official
+playwright@claude-plugins-official
+chrome-devtools-mcp@claude-plugins-official
+figma@claude-plugins-official
+design@knowledge-work-plugins
+searchfit-seo@knowledge-work-plugins
+gsap-skills@gsap-skills
